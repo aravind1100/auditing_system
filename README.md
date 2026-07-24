@@ -112,6 +112,6 @@ npm run dev
 ## 👥 Evaluator Testing Workflow
 
 1. Open the frontend in your browser at `http://localhost:5173`.
-2. Click **"Download Evaluator logs.json"** (or use the sample dataset generated in `auditLogBackend/logs.json`).
+2. Click **"Download logs.json"** (or use the sample dataset generated in `auditLogBackend/logs.json`).
 3. Click the **"Bulk Ingestion"** tab, drag & drop `logs.json`, and click **"Start Bulk Upload"**.
 4. Switch to **"Audit Logs & Explorer"** tab to test server-side search, filtering by severity/status, sorting columns, updating log status inline, and paginating through results.
